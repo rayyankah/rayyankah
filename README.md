@@ -1,14 +1,17 @@
-# Rayyan Khalil
+<h1 align="center">Rayyan Khalil</h1>
 
-Computer Science and Engineering student at Bangladesh University of Engineering and Technology (BUET).
-I spend most of my time training recognition models for competitions on free Kaggle GPUs, and the rest
-building hackathon and course projects with my teammates.
+<p align="center">
+  <b>Computer Science and Engineering at Bangladesh University of Engineering and Technology (BUET).</b><br>
+  I train recognition models for competitions on free Kaggle GPUs<br>
+  and build hackathon and course projects with my teammates.<br>
+  Competitive programmer: 1500+ problems solved, Expert on Codeforces.
+</p>
 
-I also do competitive programming: I've solved 1500+ problems and I'm an Expert on Codeforces.
-
-[LinkedIn](https://www.linkedin.com/in/rayyan-khalil-890603209/) &nbsp;·&nbsp;
-[Codeforces](https://codeforces.com/profile/Rayyan_Khalil) &nbsp;·&nbsp;
-[Email](mailto:rayyankhalil167373@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rayyan-khalil-890603209/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/Rayyan_Khalil">Codeforces</a> &nbsp;·&nbsp;
+  <a href="mailto:rayyankhalil167373@gmail.com">Email</a>
+</p>
 
 ---
 
@@ -38,10 +41,8 @@ Runner-up, 3ZERO Leadership Award, 2022.
 
 ## Tools
 
-**Languages** Python · C++ · TypeScript · JavaScript · Java
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,java,pytorch,fastapi,react,nextjs,nodejs,express,electron,postgres,mongodb,supabase,aws,gcp&perline=9" alt="Python, C++, TypeScript, JavaScript, Java, PyTorch, FastAPI, React, Next.js, Node.js, Express, Electron, PostgreSQL, MongoDB, Supabase, AWS, Google Cloud" />
+</p>
 
-**Machine learning** PyTorch · Hugging Face · LoRA fine-tuning · Kaggle
-
-**Web** FastAPI · React · Next.js · Node.js · Express · Electron
-
-**Data and cloud** PostgreSQL · MongoDB · Supabase · AWS · Google Cloud
+Also Hugging Face, LoRA fine-tuning and Kaggle for model training.
