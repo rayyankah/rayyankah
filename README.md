@@ -1,7 +1,5 @@
 # Rayyan Khalil
 
-he/him
-
 Computer Science and Engineering student at Bangladesh University of Engineering and Technology (BUET).
 I spend most of my time training recognition models for competitions on free Kaggle GPUs, and the rest
 building hackathon and course projects with my teammates.
