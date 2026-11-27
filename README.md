@@ -1,7 +1,12 @@
 # Rayyan Khalil
 
-Computer Science and Engineering student. I spend most of my time training recognition models for
-competitions on free Kaggle GPUs, and the rest building hackathon and course projects with my teammates.
+Computer Science and Engineering student at Bangladesh University of Engineering and Technology (BUET).
+I spend most of my time training recognition models for competitions on free Kaggle GPUs, and the rest
+building hackathon and course projects with my teammates.
+
+[LinkedIn](https://www.linkedin.com/in/rayyan-khalil-890603209/) &nbsp;·&nbsp;
+[Codeforces](https://codeforces.com/profile/Rayyan_Khalil) &nbsp;·&nbsp;
+[Email](mailto:rayyankhalil167373@gmail.com)
 
 ---
 
@@ -10,6 +15,10 @@ competitions on free Kaggle GPUs, and the rest building hackathon and course pro
 | Competition | Task and result |
 | --- | --- |
 | [**R.O.A.D. Barbados Historic Handwriting**](https://github.com/rayyankah/barbados-historic-handwriting), Zindi | Transcribe handwritten lines from 17th and 18th century Barbados deeds and wills. **46th of 732** on the private leaderboard, 0.9265 public. I trained the readers: Qwen3-VL and Qwen3.5 with LoRA on the vision encoder and the language model together, plus Florence-2 and TrOCR for variety. The submission is a minimum Bayes risk vote across up to 16 of them. |
+
+## Recognition
+
+Runner-up, 3ZERO Leadership Award, 2022.
 
 ## Projects
 
