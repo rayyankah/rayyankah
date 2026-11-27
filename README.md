@@ -1,8 +1,13 @@
 # Rayyan Khalil
 
+he/him
+
 Computer Science and Engineering student at Bangladesh University of Engineering and Technology (BUET).
 I spend most of my time training recognition models for competitions on free Kaggle GPUs, and the rest
 building hackathon and course projects with my teammates.
+
+I also do competitive programming on Codeforces. My templates and solved problems, from DP optimisations
+to suffix automata, live in [cp_template](https://github.com/rayyankah/cp_template).
 
 [LinkedIn](https://www.linkedin.com/in/rayyan-khalil-890603209/) &nbsp;·&nbsp;
 [Codeforces](https://codeforces.com/profile/Rayyan_Khalil) &nbsp;·&nbsp;
