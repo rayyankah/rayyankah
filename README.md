@@ -6,7 +6,7 @@ Computer Science and Engineering student at Bangladesh University of Engineering
 I spend most of my time training recognition models for competitions on free Kaggle GPUs, and the rest
 building hackathon and course projects with my teammates.
 
-I also do competitive programming, and I'm an Expert on Codeforces.
+I also do competitive programming: I've solved 1500+ problems and I'm an Expert on Codeforces.
 
 [LinkedIn](https://www.linkedin.com/in/rayyan-khalil-890603209/) &nbsp;·&nbsp;
 [Codeforces](https://codeforces.com/profile/Rayyan_Khalil) &nbsp;·&nbsp;
