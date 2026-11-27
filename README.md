@@ -12,16 +12,6 @@ I also do competitive programming: I've solved 1500+ problems and I'm an Expert 
 
 ---
 
-## Competitions
-
-| Competition | Task and result |
-| --- | --- |
-| [**R.O.A.D. Barbados Historic Handwriting**](https://github.com/rayyankah/barbados-historic-handwriting), Zindi | Transcribe handwritten lines from 17th and 18th century Barbados deeds and wills. **46th of 732** on the private leaderboard, 0.9265 public. I trained the readers: Qwen3-VL and Qwen3.5 with LoRA on the vision encoder and the language model together, plus Florence-2 and TrOCR for variety. The submission is a minimum Bayes risk vote across up to 16 of them. |
-
-## Recognition
-
-Runner-up, 3ZERO Leadership Award, 2022.
-
 ## Projects
 
 | Project | What it does |
@@ -35,6 +25,16 @@ Runner-up, 3ZERO Leadership Award, 2022.
 
 Smaller things: a [Super Mario game](https://github.com/rayyankah/Super-Mario-Game) in C++ and a
 [buzzer quiz](https://github.com/rayyankah/buzzer-quiz) for the CSE 24 reception.
+
+## Competitions
+
+| Competition | Task and result |
+| --- | --- |
+| [**R.O.A.D. Barbados Historic Handwriting**](https://github.com/rayyankah/barbados-historic-handwriting), Zindi | Transcribe handwritten lines from 17th and 18th century Barbados deeds and wills. **46th of 732** on the private leaderboard, 0.9265 public. I trained the readers: Qwen3-VL and Qwen3.5 with LoRA on the vision encoder and the language model together, plus Florence-2 and TrOCR for variety. The submission is a minimum Bayes risk vote across up to 16 of them. |
+
+## Recognition
+
+Runner-up, 3ZERO Leadership Award, 2022.
 
 ## Tools
 
